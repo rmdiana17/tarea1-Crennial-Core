@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "The Little Explorer",
+    "description": "Exploring the world safely with guided movement and comprehensive care protocols.",
+    "price": "$1,250",
+    "imageUrl": "img/c1.jpg",
+    "button": "View Details"
+  },
+  {
+    "id": 2,
+    "name": "Urban Minimalist",
+    "description": "Modern minimalist design for contemporary families who value simplicity.",
+    "price": "$1,100",
+    "imageUrl": "img/c2.jpg",
+    "button": "View Details"
+  },
+  {
+    "id": 3,
+    "name": "Dreamy Skins",
+    "description": "Soft and comfortable care products designed for baby's sensitive skin.",
+    "price": "$1,300",
+    "imageUrl": "img/c3.jpg",
+    "button": "View Details"
+  }
+]

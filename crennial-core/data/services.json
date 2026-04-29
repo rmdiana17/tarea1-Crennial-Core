@@ -1,0 +1,28 @@
+{
+  "plagiocephaly": {
+    "title": "What is Plagiocephaly?",
+    "description": "A common condition where an infant's head develops in a flattened shape.",
+    "icon": "head-side-virus",
+    "points": [
+      "Most cases are treatable with early intervention",
+      "Often results from sleeping position or neck tightness on one side",
+      "Non-invasive treatment options available"
+    ]
+  },
+  "indices": {
+    "title": "Understanding Indices",
+    "description": "We measure the Cranial Index and Asymmetry, providing scientific baselines for your baby's journey.",
+    "stats": {
+      "cranialIndex": "0.90+",
+      "accuracy": "3D Tech"
+    }
+  },
+  "success": {
+    "improvementRate": "98%",
+    "improvementLabel": "Improvement Rate",
+    "rating": "5/5",
+    "ratingLabel": "Customer Rating",
+    "families": "500+",
+    "familiesLabel": "Happy Families"
+  }
+}

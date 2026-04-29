@@ -1,0 +1,648 @@
+/* ==========================================
+   ROOT COLORS & VARIABLES
+   ========================================== */
+:root {
+    --primary-brown: #8B5A3C;
+    --secondary-brown: #A0644E;
+    --light-bg: #F0F4F8;
+    --teal: #2C6E7F;
+    --teal-light: #4A8F9E;
+    --text-dark: #2D3E50;
+    --text-muted: #242a30;
+    --border-light: #E8EEF4;
+    --white: #FFFFFF;
+}
+
+/* ==========================================
+   GENERAL STYLES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+p {
+    color: var(--text-muted);
+}
+
+.lead {
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* ==========================================
+   BUTTONS & COMPONENTS
+   ========================================== */
+.btn-custom {
+    background-color: var(--primary-brown);
+    color: var(--white) !important;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.btn-custom:hover {
+    background-color: var(--secondary-brown);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(139, 90, 60, 0.3);
+}
+
+.btn-custom:active {
+    transform: translateY(0);
+}
+
+.btn-outline-secondary {
+    border: 2px solid var(--text-muted);
+    color: var(--text-dark) !important;
+    font-weight: 600;
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--text-dark);
+    color: var(--white) !important;
+    border-color: var(--text-dark);
+}
+
+/* ==========================================
+   NAVBAR
+   ========================================== */
+.navbar {
+    padding: 1.5rem 0;
+    margin-bottom: 2rem;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: var(--primary-brown) !important;
+}
+
+.navbar-brand i {
+    margin-right: 0.5rem;
+}
+
+.nav-link {
+    color: var(--text-dark) !important;
+    font-weight: 500;
+    margin: 0 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-brown) !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--primary-brown) !important;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .navbar-collapse {
+        margin-top: 1rem;
+    }
+    
+    .nav-link {
+        padding: 0.5rem 0 !important;
+    }
+    
+    .btn-custom {
+        margin-top: 0.5rem;
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+.hero-section {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, #F0F4F8 0%, #E8F1F7 100%);
+    align-items: center;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    animation: fadeInDown 0.8s ease;
+}
+
+.hero-section .text-danger {
+    color: var(--primary-brown) !important;
+    font-style: italic;
+}
+
+.hero-section p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 0.8s ease 0.2s backwards;
+}
+
+.badge {
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+    letter-spacing: 0.5px;
+    animation: fadeIn 0.8s ease 0.1s backwards;
+}
+
+.hero-section .d-flex {
+    animation: fadeInUp 0.8s ease 0.3s backwards;
+}
+
+.hero-section img {
+    border-radius: 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    animation: fadeInRight 0.8s ease 0.2s backwards;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero-section {
+        padding: 4rem 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-section .d-flex {
+        flex-direction: column;
+    }
+    
+    .hero-section .btn {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   UNDERSTANDING SECTION
+   ========================================== */
+.card {
+    border-radius: 1rem;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border-light);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card i {
+    color: var(--primary-brown);
+}
+
+.card-title {
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.card-text {
+    line-height: 1.8;
+}
+
+.list-unstyled li {
+    margin-bottom: 0.75rem;
+    color: var();
+}
+
+.list-unstyled .text-success {
+    color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1.5rem !important;
+    }
+}
+
+/* ==========================================
+   PRODUCTS SECTION
+   ========================================== */
+.product-card {
+    border: none;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background: var(--white);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-card .card-body {
+    padding: 2rem;
+}
+
+.product-card .card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.product-card .price {
+    font-size: 1.5rem;
+    color: var(--primary-brown);
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+@media (max-width: 768px) {
+    .product-card img {
+        height: 250px;
+    }
+}
+
+/* ==========================================
+   SECTION TEAL (PATIENT SUCCESS)
+   ========================================== */
+.section-teal {
+    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-light) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.section-teal::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: moveBackground 20s linear infinite;
+}
+
+@keyframes moveBackground {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(50px, 50px);
+    }
+}
+
+.stat-box {
+    position: relative;
+    z-index: 1;
+    padding: 2rem;
+}
+
+.stat-box h2 {
+    color: var(--white);
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.stat-box .lead {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 768px) {
+    .stat-box {
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .stat-box h2 {
+        font-size: 2rem;
+    }
+}
+
+/* ==========================================
+   TESTIMONIALS SECTION
+   ========================================== */
+.testimonial-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.testimonial-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1.5rem;
+    border: 3px solid var(--primary-brown);
+    object-fit: cover;
+}
+
+.testimonial-card .stars {
+    color: #FFB84D;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.testimonial-card p {
+    font-style: italic;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+.testimonial-card .name {
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        padding: 1.5rem;
+    }
+}
+
+/* ==========================================
+   CONTACT FORM SECTION
+   ========================================== */
+.form-label {
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    border: 1px solid var(--border-light);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary-brown);
+    box-shadow: 0 0 0 3px rgba(139, 90, 60, 0.1);
+}
+
+.form-control-lg {
+    padding: 1rem;
+}
+
+.invalid-feedback {
+    display: block;
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+@media (max-width: 768px) {
+    #contact .row {
+        flex-direction: column-reverse;
+    }
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+footer {
+    background-color: #1A2332 !important;
+    margin-top: 4rem;
+}
+footer p{
+    color: #fff !important;
+}
+
+footer h5, footer h6 {
+    color: var(--white);
+}
+
+footer a {
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--primary-brown);
+}
+
+footer hr {
+    margin: 1.5rem 0;
+}
+
+@media (max-width: 768px) {
+    footer .row > div {
+        margin-bottom: 2rem;
+    }
+}
+
+/* ==========================================
+   MODAL STYLES
+   ========================================== */
+.modal-content {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-light);
+    padding: 2rem;
+}
+
+.modal-body {
+    padding: 2rem;
+}
+
+.modal-title {
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.btn-close {
+    opacity: 0.5;
+}
+
+.btn-close:hover {
+    opacity: 1;
+}
+
+/* ==========================================
+   RESPONSIVE UTILITIES
+   ========================================== */
+@media (max-width: 1200px) {
+    .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+    
+    .display-5 {
+        font-size: 2rem !important;
+    }
+    
+    section {
+        padding: 3rem 0 !important;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        font-size: 0.95rem;
+    }
+    
+    .btn, .btn-lg {
+        font-size: 0.9rem;
+        padding: 0.6rem 1.2rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+/* ==========================================
+   SCROLL BEHAVIOR & ANIMATIONS
+   ========================================== */
+html {
+    scroll-behavior: smooth;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+.shadow {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+
+.shadow-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ==========================================
+   UTILITY CLASSES
+   ========================================== */
+.text-danger {
+    color: var(--primary-brown) !important;
+}
+
+.text-success {
+    color: #27ae60 !important;
+}
+
+.bg-light {
+    background-color: #F8FAFB !important;
+}
+
+.rounded-lg {
+    border-radius: 1rem;
+}
+
+/* ==========================================
+   ACCESSIBILITY
+   ========================================== */
+:focus {
+    outline: 2px solid var(--primary-brown);
+    outline-offset: 2px;
+}
+
+button:focus {
+    outline: 2px solid var(--primary-brown);
+    outline-offset: 2px;
+}

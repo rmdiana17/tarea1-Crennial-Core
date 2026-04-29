@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah - Lisa Plaza",
+    "text": "\"The quality of CrenialCore treatment transformed our family's journey. The team's expertise and gentle approach gave us incredible peace of mind throughout the process. Highly recommended!\"",
+    "rating": 5,
+    "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=faces"
+  },
+  {
+    "id": 2,
+    "name": "Michael - Ana Smith",
+    "text": "\"Amazing experience from start to finish. The professionals really understand how important this is for your baby's development. We couldn't have asked for better care and support.\"",
+    "rating": 5,
+    "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=faces"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "crennial-core",
+  "version": "1.0.0",
+  "description": "CrenialCore - Expert Care for Every Little Adventure. Precision Medicine Meets a Gentle Touch.",
+  "homepage": "https://yourusername.github.io/crennial-core",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/crennial-core.git"
+  },
+  "keywords": [
+    "pediatrics",
+    "plagiocephaly",
+    "medical",
+    "healthcare",
+    "baby-care",
+    "landing-page"
+  ],
+  "author": "CrenialCore Team",
+  "license": "MIT",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "http-server",
+    "build": "echo \"No build process needed for static site\""
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
